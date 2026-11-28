@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mafioso</title>
+</head>
+<body>
+<div id="game">مافیوزو در حال بارگذاری...</div>
+<script>
+const tg = window.Telegram?.WebApp;
+tg?.ready();
+tg?.expand();
+
+document.getElementById("game").innerHTML = `
+<h1>🎩 مافیوزو</h1>
+<p>بازی آماده اتصال به ربات است.</p>
+`;
+</script>
+</body>
+</html>
